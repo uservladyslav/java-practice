@@ -15,7 +15,7 @@ public class WordCount {
         String[] first = {"a", "b", "c", "a"};
         String[] second = {"a", "c", "c", "a"};
 
-        System.out.println(countWords(first));
-        System.out.println(countWords(second));
+        System.out.println(countWords(first)); //{a=2, b=1, c=1}
+        System.out.println(countWords(second)); //{a=2, c=2}
     }
 }
